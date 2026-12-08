@@ -1,0 +1,17 @@
+stage                                       seconds   share
+load_input_documents                            9.5    0.1%
+create_base_text_units                         16.1    0.2%
+create_final_documents                          1.1    0.0%
+extract_graph                                 954.5   14.1%
+finalize_graph                                 58.8    0.9%
+extract_covariates                              0.0    0.0%
+create_communities                             19.5    0.3%
+create_final_text_units                        20.3    0.3%
+create_community_reports                     3058.8   45.1%
+generate_text_embeddings                     2641.5   38.9%
+TOTAL                                        6788.2
+entities: 33,854 rows
+relationships: 62,632 rows
+communities: 3,165 rows
+community_reports: 3,146 rows
+text_units: 4,326 rows

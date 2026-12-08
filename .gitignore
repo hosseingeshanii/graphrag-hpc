@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+runs/
+*.out
+*.err
+.env
